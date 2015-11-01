@@ -146,7 +146,7 @@ function addNew()
 	if(day_end >= day_beg)
 	{
 		$('static').innerHTML = '正在提交···';
-		jQuery.post( './plugin.php?id=nuaa_callendar:add&mod=add2', {fid:fid,title:title,url:url,day_beg:day_beg,day_end:day_end,group:group}, function( text){
+		jQuery.post( './plugin.php?id=nuaa_calendar:add&mod=add2', {fid:fid,title:title,url:url,day_beg:day_beg,day_end:day_end,group:group}, function( text){
 			$('static').innerHTML = text ;
 		}, 'text');
 	}else
@@ -196,7 +196,7 @@ function addNew()
 			{
 				// POST( URL,date,fn,type);
 				$.post(
-					'./plugin.php?id=nuaa_callendar:add&mod=del_act',
+					'./plugin.php?id=nuaa_calendar:add&mod=del_act',
 					{aid:a_id},
 					function( re){
 						if( '1'==re)
@@ -226,7 +226,7 @@ function addNew()
 			// 赋值短名引用
 			var G = groupPanel;
 			$.get(
-				'./source/plugin/nuaa_callendar/list.php?day='+day+'&pageno='+_pageno,
+				'./source/plugin/nuaa_calendar/list.php?day='+day+'&pageno='+_pageno,
 				function( acts){
 					B_day=day;
 					// 刷新列表
@@ -342,7 +342,7 @@ border:#0000FF solid 1px;
 </style>
 </head>
 <body>
-<script type="text/javascript" src="./source/plugin/nuaa_callendar/fullcalendar/calendar.js"></script>
+<script type="text/javascript" src="./source/plugin/nuaa_calendar/fullcalendar/calendar.js"></script>
 <div class="set_head">
 	<p><label for="act_fid">板块id：</label><input id="act_fid" value="0" type="text" size="12" />(注：门户默认为0,内部区为50)</p>
 	<p><label for="act_title">活动标题：</label><input id="act_title" type="text" size="12" /></p>

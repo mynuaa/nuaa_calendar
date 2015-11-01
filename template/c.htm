@@ -2,11 +2,11 @@
 {if 1}
 <!-- ############# Calendar-BEGIN ####################### -->
 		<div id="calendar_content">
-				<link rel='stylesheet' type='text/css' href='./source/plugin/nuaa_callendar/fullcalendar/fullcalendar-new.css' />
-				<link rel='stylesheet' type='text/css' href='./source/plugin/nuaa_callendar/fullcalendar/fullcalendar.print.css' media='print' />
-				<script type='text/javascript' src='./source/plugin/nuaa_callendar/jquery/jquery-1.5.2.min.js' /></script>
-				<script type='text/javascript' src='./source/plugin/nuaa_callendar/jquery/jquery-ui-1.8.11.custom.min.js' /></script>
-				<script type='text/javascript' src='./source/plugin/nuaa_callendar/fullcalendar/fullcalendar.js' /></script>
+				<link rel='stylesheet' type='text/css' href='./source/plugin/nuaa_calendar/fullcalendar/fullcalendar-new.css' />
+				<link rel='stylesheet' type='text/css' href='./source/plugin/nuaa_calendar/fullcalendar/fullcalendar.print.css' media='print' />
+				<script type='text/javascript' src='./source/plugin/nuaa_calendar/jquery/jquery-1.5.2.min.js' /></script>
+				<script type='text/javascript' src='./source/plugin/nuaa_calendar/jquery/jquery-ui-1.8.11.custom.min.js' /></script>
+				<script type='text/javascript' src='./source/plugin/nuaa_calendar/fullcalendar/fullcalendar.js' /></script>
 				<script type='text/javascript'>
 						jQuery.noConflict();
 						var calendar_on = false;
@@ -121,7 +121,7 @@
 														}
 														
 														$.get(
-															'./source/plugin/nuaa_callendar/activits.php', 
+															'./source/plugin/nuaa_calendar/activits.php', 
 															{fid:fid,day_beg:day_beg,day_end:day_end}, 
 															function( acts){													
 																// prama g_id to store group id
