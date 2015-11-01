@@ -5,7 +5,7 @@
 	{
 		if( isset($_POST['aid']))
 		{
-			$sql = 'DELETE FROM `'.DB::table('calendar_cont').'`
+			$sql = 'DELETE FROM `'.DB::table('cdb_calendar_cont').'`
 			WHERE `id`='.$_POST['aid'];
 			$res = DB::query( $sql);
 			$succeed = ($res?'1':'0');

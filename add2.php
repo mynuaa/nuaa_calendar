@@ -16,7 +16,7 @@
 				exit('不是有效的链接！( 请注意添加 "http://" )');
 			if($day_end >= $day_beg)
 			{
-				$sql = "INSERT INTO  `".DB::table('calendar_cont')."` 
+				$sql = "INSERT INTO  `".DB::table('cdb_calendar_cont')."` 
 					(`fid` , `day_beg` ,  `day_end` ,	`title` , `url` , `group`)
 					VALUES 
 					('$fid',  '$day_beg',  '$day_end',  '$title',  '$url' , '$group'

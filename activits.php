@@ -15,8 +15,8 @@
 		}
 		if( isset($_GET['fid']))
 		$fid = $_GET['fid'];
-		$sql = "SELECT * FROM `".DB::table('calendar_cont')."` WHERE `fid`=$fid AND `day_end`>=$day_beg AND `day_beg`<=$day_end ;";
-		//$sql = "SELECT * FROM `calendar_cont` WHERE `day_end`>=$day_beg AND `day_beg`<=$day_end ;";
+		$sql = "SELECT * FROM `".DB::table('cdb_calendar_cont')."` WHERE `fid`=$fid AND `day_end`>=$day_beg AND `day_beg`<=$day_end ;";
+		//$sql = "SELECT * FROM `cdb_calendar_cont` WHERE `day_end`>=$day_beg AND `day_beg`<=$day_end ;";
 		$res = DB::query( $sql);
 		// 取出结果
 		$i=$j=$k=0;

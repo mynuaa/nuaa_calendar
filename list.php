@@ -27,7 +27,7 @@
 			$start_rowno=($pageno-1)*$pagesize;
 			
 			if(!isset($totalpage)){
-				$query="SELECT id FROM `".DB::table('calendar_cont')."` WHERE `day_end`>=$day";
+				$query="SELECT id FROM `".DB::table('cdb_calendar_cont')."` WHERE `day_end`>=$day";
 				$result= DB::query($query) ;
 				
 				$num_row = DB::num_rows($result);
@@ -42,7 +42,7 @@
 			}
 
 			$sql = "SELECT * 
-				FROM `".DB::table('calendar_cont')."`
+				FROM `".DB::table('cdb_calendar_cont')."`
 				WHERE `day_end`>=$day
 				ORDER BY `day_beg` ASC
 				LIMIT $start_rowno , $pagesize
