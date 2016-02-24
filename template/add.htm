@@ -9,38 +9,43 @@ a:visited {color:#464646;text-decoration:none;}
 a:hover{color:#ed145b;text-decoration:none;}
 a:active{color:#ed145b;text-decoration:none;}
 a{padding: 3px 5px;}
-td{font-size:12px}
-
+table{
+	font-family:"微软雅黑";
+}
 #act_group label:hover{
 cursor:pointer;
 }
 #act_list{
-padding:20px auto;
-text-align:center;
-margin-top:20px;
+	overflow:auto;
+	padding:20px auto;
+	text-align:center;
+	margin-top:20px;
+	font-family:"微软雅黑";
 }
 #act_list .center{
-margin-left:auto;
-margin-right:auto;
-width:960px;
+	margin-left:auto;
+	margin-right:auto;
+	width:960px;
 }
 div.act_panel{
-margin-top:4px;
-font-size:16px;
-float:left;
-display:block;
-width:980px;
-min-height:200px;
-background:#F2F9FD;
-padding:5px 5px;
-border:2px solid #80FFFF;
+	margin-top:4px;
+	font-size:16px;
+	float:left;
+	display:block;
+	width:980px;
+	min-height:300px;
+	background:#F2F9FD;
+	padding:5px 5px;
+	border:2px dotted #66D9EF;
 }
 div.act_panel .groupname{
 	font-size:24px;
 	background:#09C;
+	padding:5px;
 }
 .act_panel .groupinfo{
-text-align:right;
+	padding:5px;
+	text-align:right;
 }
 
 ul.content{
@@ -87,6 +92,7 @@ margin:0 10px;
 background:#dddddd;
 }
 .activts_t{
+	padding:5px;
 text-align:left;
 }
 a#acts_nex{
@@ -305,67 +311,113 @@ function addNew()
 </script>
 <style type="text/css">
 .set_head{
-width:400px;
-height:250px;
-text-align:left;
-padding-top:20px;
-margin: 0 auto;
+	width:400px;
+	height:400px;
+	text-align:left;
+	padding:0  20px 30px 20px;
+	margin: 10px auto;
+	border:2px dotted #0099CC;
+	border-radius:2em;
+	background:rgba(0, 0, 0, 0.1);
 }
 #add_btn{
-border:#DEE solid 1px;
-font-size:14px;
+	border:#0099CC solid 1px;
+	font-size:16px;
+	font-family:"微软雅黑";
+	border-radius:2em;
+
 }
 #add_btn:hover{
-border:#0000FF solid 1px;
+	border:black solid 1px;
 }
 #acts_day_change{
-border:#DEE solid 1px;
-font-size:14px;
+	border:#0099CC solid 1px;
+	font-size:16px;
+	font-family:"微软雅黑";
+	border-radius:2em;
 }
 #acts_day_change:hover{
 border:#0000FF solid 1px;
 }
+#acts_day{
+	font-size:16px;
+}
 #acts_pre{
-border:#DEE solid 1px;
-padding-right:1px;
+	border:#0099CC solid 1px;
+	font-size:16px;
+	font-family:"微软雅黑";
+	border-radius:2em;
 }
 #acts_pre:hover{
 border:#0000FF solid 1px;
 }
 #acts_nex{
-border:#DEE solid 1px;
-padding-right:1px;
+	border:#0099CC solid 1px;
+	font-size:16px;
+	font-family:"微软雅黑";
+	border-radius:2em;
+
 }
 #acts_nex:hover{
 border:#0000FF solid 1px;
+}
+.set_table{
+	width:500px;
+	font-family:"微软雅黑";
+	font-size:17px;
+}
+.set_table td{
+	height:55px;
+}
+.set_table input{
+	font-family:"微软雅黑";
+	font-size:15px;
 }
 </style>
 </head>
 <body>
 <script type="text/javascript" src="./source/plugin/nuaa_calendar/fullcalendar/calendar.js"></script>
 <div class="set_head">
-	<p><label for="act_fid">板块id：</label><input id="act_fid" value="0" type="text" size="12" />(注：门户默认为0,内部区为50)</p>
-	<p><label for="act_title">活动标题：</label><input id="act_title" type="text" size="12" /></p>
-	<p><label for="act_url">帖子地址：</label><input id="act_url" type="text" size="40" /></p>
-	<p id="act_group" >活动分类：
-		<label><input  name="act_group" type="radio" value="1" checked />校园活动</label>
+	<table class="set_table">
+	<tr>
+		<td><label for="act_fid">板 块 i d :</label></td>
+		<td style="padding-top:20px"><input style="width:250px;height:25px" id="act_fid" value="0" type="text" /><br/>
+		<span style="font-size:12px">(注：门户默认为0,内部区为50)</span></td>
+	</tr>
+	<tr>
+		<td><label for="act_title">活动标题 :</label></td>
+		<td><input style="width:250px;height:25px" id="act_title" type="text"  /></td>
+	</tr>
+	<tr>
+		<td><label for="act_url">帖子地址 :</label></td>
+		<td><input style="width:250px;height:25px" id="act_url" type="text" /></td>
+	</tr>
+	<tr>
+		<td id="act_group" >活动分类 :</td>
+		<td><label><input  name="act_group" type="radio" value="1" checked />校园活动</label>
 		<label><input  name="act_group" type="radio" value="2" />就业信息</label>
-		<label><input  name="act_group" type="radio" value="3" />校园热点</label>
-	</p>
-	<p><label for="day_beg">开始日期:</label><input id="day_beg" name="day_beg" type="text" value="点击选择日期" size="16" style="border:1px solid #666" readonly="readonly" onClick="showcalendar(event, this);" onFocus="showcalendar(event, this);if(this.value=='0000-00-00')this.value=''" />
-	</p>
+		<label><input  name="act_group" type="radio" value="3" />校园热点</label></td>
+	</tr>
+	<tr>
+		<td><label for="day_beg">开始日期 :</label></td>
+		<td><input id="day_beg" name="day_beg" type="text" value="点击选择日期" size="16" style="border:1px solid #AAA" readonly="readonly" onClick="showcalendar(event, this);" onFocus="showcalendar(event, this);if(this.value=='0000-00-00')this.value=''" /></td>
+	</tr>
+	<tr>
+		<td><label for="day_end"> 结束日期 :</label></td>
+		<td><input id="day_end" name="day_end" type="text" value="点击选择日期" size="16" style="border:1px solid #AAA" readonly="readonly" onClick="showcalendar(event, this);" onFocus="showcalendar(event, this);if(this.value=='0000-00-00')this.value=''" /></td>
+	</tr>
+</table>
 	
-	<p><label for="day_end"> 结束日期:</label><input id="day_end" name="day_end" type="text" value="点击选择日期" size="16" style="border:1px solid #666" readonly="readonly" onClick="showcalendar(event, this);" onFocus="showcalendar(event, this);if(this.value=='0000-00-00')this.value=''" /></p>
 	<div id="static" style="width: 150px;float: left;color:red;font-weight:bold;" ></div>
 	<p align="right">
-		
 		<a href="javascript:;" id="add_btn" onClick="addNew();" >&nbsp;添 加&nbsp;</a>
 	</p>
 	
 </div>
 <div id="act_list">
 <div class="center" >
-<p style="font-size:14px;"><a href="javascript:;" id="acts_pre">&nbsp;上一页&nbsp;</a><label for="acts_day">日期：</label><input id="acts_day" name="acts_day" type="text" value=" " size="16" style="border:1px solid #666" readonly="readonly" onClick="showcalendar(event, this);" onFocus="showcalendar(event, this);if(this.value=='0000-00-00')this.value=''" />&nbsp;<a href="javascript:;" id="acts_day_change" > 查看 </a> <a href="javascript:;" id="acts_nex">&nbsp;下一页&nbsp;</a></p>
+<p style="font-size:14px;">
+<a href="javascript:;" id="acts_pre">&nbsp;上一页&nbsp;</a><label for="acts_day">日期：</label><input id="acts_day" name="acts_day" type="text" value=" " size="16" style="border:1px solid #666" readonly="readonly" onClick="showcalendar(event, this);" onFocus="showcalendar(event, this);if(this.value=='0000-00-00')this.value=''" />&nbsp;<a href="javascript:;" id="acts_day_change" > 查看 </a> <a href="javascript:;" id="acts_nex">&nbsp;下一页&nbsp;</a></p>
 	<div id="group" class="act_panel" >
 		<div class="groupname" >活动列表</div>
 		<div class="activts_t" style="background:#ccddcc;" ><span class="id"> ID </span><span class="group-name" >活动类型</span><span class="title"> 活动标题 </span><span class="time"> 开始日期 </span><span class="time"> 结束日期 </span><span class="url"> 帖子地址 </span><a href="javascript:;"  >删除</a></div>
